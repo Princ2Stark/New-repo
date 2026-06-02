@@ -1,3 +1,3 @@
 # New-repo
 My first repos
-my new discription
+updated repository description
